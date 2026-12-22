@@ -1,0 +1,27 @@
+# 本地对照克隆，不纳入仓库
+_cmp_remote/
+
+# IDE / 工具配置
+.idea/
+.vscode/
+.claude/
+*.iml
+
+# Python 环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# 前端依赖与构建产物
+node_modules/
+dist/
+
+# 运行时日志与私有配置
+logs/
+*.log
+.env
+.env.*
+!.env.example
+config.json
+secrets.json
